@@ -1,85 +1,66 @@
 <div align="center">
 
-# XROFCEO
+# xrofceo
 
-**Разработчик • Основатель XROF • Создатель цифровых продуктов**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=4000&color=00E676&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%D0%97%D0%B0%D1%85%D0%BE%D1%87%D0%B5%D1%88%D1%8C+-+%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D1%8C+%D0%B2%D1%80%D0%B5%D0%BC%D1%8F;%D0%9D%D0%B5+%D0%B7%D0%B0%D1%85%D0%BE%D1%87%D0%B5%D1%88%D1%8C+-+%D0%BD%D0%B0%D0%B9%D0%B4%D0%B5%D1%88%D1%8C+%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D1%83" alt="Quote"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF6B00&center=true&vCenter=true&width=600&lines=Think.+Build.+Ship.+Repeat.;Less+noise.+More+engineering.)](https://github.com/xrofceo)
+[![Website](https://img.shields.io/badge/xrof.xyz-161b22?style=for-the-badge&logo=googlechrome&logoColor=00E676)](https://xrof.xyz)
+[![Telegram](https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=00E676)](https://t.me/xrofceo)
 
-[![Website](https://img.shields.io/badge/XROF.XYZ-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xrof.xyz)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-FF6B00?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xrofceo)
-[![GitHub](https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xrofceo)
-
-[Русский](#-русский) • [English](#-english)
+[RU](#обо-мне) / [EN](#about-me)
 
 </div>
 
 ---
 
-## 🇷🇺 Русский
+## Обо мне
 
-### Обо мне
+Занимаюсь программированием. В основном пишу на Python, интересуюсь веб-разработкой, автоматизацией и нейросетями.
 
-Независимый разработчик и основатель XROF. Создаю собственные цифровые продукты, экспериментирую с технологиями и превращаю идеи в работающие решения.
+В свободное время пишу код, пробую новые технологии и экспериментирую с разными идеями.
 
-Интересуюсь веб-разработкой, искусственным интеллектом, автоматизацией и проектированием современных сервисов.
+## About me
 
-### Мои проекты
+Mostly coding in Python. Interested in web development, automation and AI.
 
-**XROF — Рентген отзывов**
-
-Интеллектуальный сервис для анализа отзывов, выявления накруток и проверки достоверности рейтингов.
-
-[![Открыть XROF](https://img.shields.io/badge/ОТКРЫТЬ_XROF-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xrof.xyz)
-
-**NumQuest**
-
-Образовательная платформа для изучения систем счисления в игровом формате.
+I spend my free time coding, trying new technologies and experimenting with different ideas.
 
 ---
 
-## 🇬🇧 English
-
-### About me
-
-Independent software developer and founder of XROF. I build digital products, experiment with technology and turn ideas into working solutions.
-
-Interested in web development, artificial intelligence, automation and modern software architecture.
-
-### My projects
-
-**XROF — X-Ray of Reviews**
-
-An intelligent service for review analysis, detection of manipulated reviews and rating verification.
-
-[![Explore XROF](https://img.shields.io/badge/EXPLORE_XROF-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xrof.xyz)
-
-**NumQuest**
-
-A gamified educational platform for learning numeral systems.
-
----
-
-## GitHub Activity
+## Стек / Tech stack
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xrofceo&bg_color=0d1117&color=ff6b00&line=ff6b00&point=ffffff&hide_border=true&area=true&area_color=ff6b00" width="100%"/>
+**Языки / Languages**
 
-![Profile views](https://komarev.com/ghpvc/?username=xrofceo&color=ff6b00&style=for-the-badge&label=PROFILE+VIEWS)
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark"/>
+
+**Фреймворки / Frameworks**
+
+<img src="https://skillicons.dev/icons?i=flask,fastapi,react,nodejs&theme=dark"/>
+
+**Базы данных / Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark"/>
+
+**Инструменты / Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,figma&theme=dark"/>
 
 </div>
 
 ---
 
+## GitHub
+
 <div align="center">
 
-**Less noise. More engineering.**
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=xrofceo&show_icons=true&theme=dark&bg_color=0d1117&title_color=00e676&icon_color=00e676&hide_border=true"/>
 
-**Меньше шума. Больше разработки.**
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xrofceo&layout=compact&theme=dark&bg_color=0d1117&title_color=00e676&hide_border=true"/>
 
-[![Telegram](https://img.shields.io/badge/CONTACT_ME-FF6B00?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/xrofceo)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=xrofceo&bg_color=0d1117&color=00e676&line=00c853&point=ffffff&hide_border=true&area=true"/>
 
-`© 2026 XROFCEO`
+![Views](https://komarev.com/ghpvc/?username=xrofceo&color=00c853&style=flat-square&label=Views)
 
 </div>
