@@ -7,7 +7,6 @@
 [![Website](https://img.shields.io/badge/xrof.xyz-161b22?style=for-the-badge&logo=googlechrome&logoColor=00E676)](https://xrof.xyz)
 [![Telegram](https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=00E676)](https://t.me/xrofceo)
 
----
 
 ## Стек / Tech stack
 
