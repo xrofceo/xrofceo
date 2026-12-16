@@ -7,24 +7,6 @@
 [![Website](https://img.shields.io/badge/xrof.xyz-161b22?style=for-the-badge&logo=googlechrome&logoColor=00E676)](https://xrof.xyz)
 [![Telegram](https://img.shields.io/badge/Telegram-161b22?style=for-the-badge&logo=telegram&logoColor=00E676)](https://t.me/xrofceo)
 
-[RU](#обо-мне) / [EN](#about-me)
-
-</div>
-
----
-
-## Обо мне
-
-Занимаюсь программированием. В основном пишу на Python, интересуюсь веб-разработкой, автоматизацией и нейросетями.
-
-В свободное время пишу код, пробую новые технологии и экспериментирую с разными идеями.
-
-## About me
-
-Mostly coding in Python. Interested in web development, automation and AI.
-
-I spend my free time coding, trying new technologies and experimenting with different ideas.
-
 ---
 
 ## Стек / Tech stack
